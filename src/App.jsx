@@ -1,15 +1,27 @@
+import { useState } from 'react'
 import languages from '../public/languages'
 
 function App() {
 
+  const [language, setLanguage] = useState(languages[0])
+
   return (
     <>
+
       <h1>Learn Web development</h1>
       {
         languages.map(lang => (
-          <button>{lang.title}</button>
+          <button
+            key={lang.id}
+            onClick={() => setLanguage(lang)}
+          >{lang.title}</button>
         ))
       }
+      <div>
+        <strong>{language.title}</strong>
+        <p>{language.description}</p>
+      </div>
+
     </>
   )
 }

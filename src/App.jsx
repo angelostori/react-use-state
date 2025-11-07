@@ -9,7 +9,7 @@ function App() {
     <>
 
       <h1>Learn Web development</h1>
-      <div>
+      <div id='buttons'>
         {
           languages.map(lang => (
             <button
@@ -19,7 +19,7 @@ function App() {
         }
       </div>
 
-      <div>
+      <div className='window'>
         <strong>{language.title}</strong>
         <p>{language.description}</p>
       </div>

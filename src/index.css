@@ -3,3 +3,38 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+}
+
+#buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.window {
+  padding: 1rem;
+  border: black solid;
+  border-radius: 10px;
+  width: 60%;
+  margin: auto;
+}
+
+button {
+  border: darkblue solid;
+  border-radius: 10px;
+  padding: 0.5rem;
+  background: darkblue;
+  color: white;
+}

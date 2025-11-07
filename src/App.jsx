@@ -9,14 +9,16 @@ function App() {
     <>
 
       <h1>Learn Web development</h1>
-      {
-        languages.map(lang => (
-          <button
-            key={lang.id}
-            onClick={() => setLanguage(lang)}
-          >{lang.title}</button>
-        ))
-      }
+      <div>
+        {
+          languages.map(lang => (
+            <button
+              key={lang.id}
+              onClick={() => setLanguage(lang)}>{lang.title}</button>
+          ))
+        }
+      </div>
+
       <div>
         <strong>{language.title}</strong>
         <p>{language.description}</p>
